@@ -1,0 +1,38 @@
+version: 1
+
+# Converted from Zenodo record 15126514 (https://zenodo.org/records/15126514).
+project:
+  id: isp-cyriac-2025-midbrain-pupil-contrast
+  title: "The relationship of midbrain reticular activity with pupil dynamics is modulated by visual contrast"
+  doi: 10.5281/zenodo.15126514
+  date: 2025-06-04
+  authors:
+  - name:
+      given: "Anju"
+      family: "Cyriac"
+    affiliations:
+    - "Neuromatch Academy, Neuromatch, Inc."
+    # roles: from the CRediT sheet
+  - name:
+      given: "Bianca"
+      family: "Sieveritz"
+    orcid: 0000-0002-5383-4776
+    affiliations:
+    - "Center for Neural Science, New York University, New York, USA"
+    # roles: from the CRediT sheet
+  # keywords: none on the record; take them from the manuscript
+  github: https://github.com/impact-scholars/cyriac-2025-midbrain-pupil-contrast
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/hpz8ZoFwNpE?feature=shared
+  - file: "Blindsight_Brigade__Code.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/hpz8ZoFwNpE?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
