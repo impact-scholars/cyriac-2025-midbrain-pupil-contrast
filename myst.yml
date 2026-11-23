@@ -1,35 +1,47 @@
 version: 1
 
-# Converted from Zenodo record 15126514 (https://zenodo.org/records/15126514).
+# Converted from Zenodo record 15126514 (https://zenodo.org/records/15126514): manuscript PDF,
+# supplementary PDF, public summary, CRediT sheet, figure and code.
 project:
   id: isp-cyriac-2025-midbrain-pupil-contrast
   title: "The relationship of midbrain reticular activity with pupil dynamics is modulated by visual contrast"
   doi: 10.5281/zenodo.15126514
   date: 2025-06-04
   authors:
-  - name:
-      given: "Anju"
-      family: "Cyriac"
+  - name: Anju Cyriac
+    email: anjucyriac.m@gmail.com
+    corresponding: true
     affiliations:
-    - "Neuromatch Academy, Neuromatch, Inc."
-    # roles: from the CRediT sheet
-  - name:
-      given: "Bianca"
-      family: "Sieveritz"
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Formal analysis, Methodology, Project administration, Software, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Bianca Sieveritz
     orcid: 0000-0002-5383-4776
     affiliations:
-    - "Center for Neural Science, New York University, New York, USA"
-    # roles: from the CRediT sheet
-  # keywords: none on the record; take them from the manuscript
+    - Center for Neural Science, New York University, New York, USA
+    roles: [Conceptualization, Formal analysis, Methodology, Project administration, Software, Supervision, Validation, Visualization, Writing - review & editing]
+  keywords:
+  - Midbrain Reticular Formation
+  - Pupil Dynamics
+  - Visual Contrast
+  - Cross-Correlation
   github: https://github.com/impact-scholars/cyriac-2025-midbrain-pupil-contrast
   bibliography:
   - bib.bib
   toc:
   - file: index.md
+  - file: supplementary.md
+  exports:
+  - format: typst
+    id: typst-pdf
+    articles:
+    - file: index.md
+      title:
+    - file: supplementary.md
+      title:
   downloads:
   - title: Seminar Presentation
     url: https://youtu.be/hpz8ZoFwNpE?feature=shared
-  - file: "Blindsight_Brigade__Code.zip"
+  - file: Blindsight_Brigade__Code.zip
     title: Code
   options:
     youtube: https://youtu.be/hpz8ZoFwNpE?feature=shared
