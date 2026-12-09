@@ -1,33 +1,49 @@
 version: 1
 
-# Your paper's metadata. Fill in the form below; do not add `extends:`.
-# https://scholar.nexus/oaktree-sapling/start/paper
+# Converted from Zenodo record 15126514 (https://zenodo.org/records/15126514): manuscript PDF,
+# supplementary PDF, public summary, CRediT sheet, figure and code.
 project:
-  # An id unique in the journal.
-  # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: isp-cyriac-2025-midbrain-pupil-contrast
+  title: "The relationship of midbrain reticular activity with pupil dynamics is modulated by visual contrast"
+  doi: 10.5281/zenodo.15126514
+  date: 2025-06-04
+  authors:
+  - name: Anju Cyriac
+    email: anjucyriac.m@gmail.com
+    corresponding: true
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Formal analysis, Methodology, Project administration, Software, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Bianca Sieveritz
+    orcid: 0000-0002-5383-4776
+    affiliations:
+    - Center for Neural Science, New York University, New York, USA
+    roles: [Conceptualization, Formal analysis, Methodology, Project administration, Software, Supervision, Validation, Visualization, Writing - review & editing]
+  keywords:
+  - Midbrain Reticular Formation
+  - Pupil Dynamics
+  - Visual Contrast
+  - Cross-Correlation
   github: https://github.com/impact-scholars/cyriac-2025-midbrain-pupil-contrast
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
-    - bib.bib
+  - bib.bib
+  toc:
+  - file: index.md
+  - file: supplementary.md
+  exports:
+  - format: typst
+    id: typst-pdf
+    articles:
+    - file: index.md
+      title:
+    - file: supplementary.md
+      title:
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/hpz8ZoFwNpE?feature=shared
+  - file: Blindsight_Brigade__Code.zip
+    title: Code
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
+    youtube: https://youtu.be/hpz8ZoFwNpE?feature=shared
     oaktree-sapling:
       edition: isp-micropublication-2024
