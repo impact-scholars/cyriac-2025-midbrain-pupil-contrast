@@ -8,6 +8,10 @@ acknowledgements: |
   We thank the Neuromatch Academy and the Impact Scholars Program for giving us this valuable opportunity. We also thank Karishma K for her contributions to the project's conceptualization.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15126514>.
+:::
+
 Studies in non-human primates have established that multiple brain areas such as the lateral geniculate nucleus [@burr1994; @buttner1973; @noda1975a; @noda1975b], the midbrain reticular formation (MRF; {cite:t}`horn2006`), the superior colliculus [@mohler1977; @walker1995; @wurtz1976], and the visual cortex [@gilbert1983; @livingstone1984; @tootell1981] play key roles in gaze and pupil control, and visual processing. The MRF contains neurons with saccade-related activity [@moschovakis1996; @strassman1986; @yoshida1982], neurons that inhibit these saccade neurons during fixation and slow eye movements [@nakao1989; @nakao1991; @ohgaki1989], and neurons with tonic discharge frequencies that indicate the eye position [@moschovakis1996]. The MRF is connected with other areas involved in gaze control such as the superior colliculus [@edwards1976; @moschovakis1988; @nakao1990]. Neural activity in the superior colliculus is modulated by visual stimuli [@veale2024], and neurons in the MRF that receive input from the superior colliculus are active during eye movements [@buttner1977; @crawford1992; @vilis1989]. Furthermore, information about visual stimuli might be relayed to the MRF through the superior vestibular nucleus [@horn2006] from visual association cortices [@akbarian1994]. Given the evidence that visual input might modulate MRF activity, we utilized an open-source dataset to investigate whether the relationship between neural activity in the MRF and pupil dynamics is modulated by visual stimuli.
 
 # Research Approach
